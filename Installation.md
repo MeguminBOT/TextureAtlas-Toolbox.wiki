@@ -1,13 +1,11 @@
-How to install the tool.
-
 # Windows
-## Standard Install
+### Standard Install
 Download the .exe file from your preferred link.
 * [GitHub](https://github.com/MeguminBOT/TextureAtlas-to-GIF-and-Frames/releases)
 * [SourceForge](https://sourceforge.net/projects/textureatlas-to-gif-and-frames/)
 * [GameBanana](https://gamebanana.com/tools/16621)
 
-## Manual install
+### Manual install
 1. Download and Install Python 3.10 or newer. You can download Python here: [Python for Windows](https://www.python.org/downloads/windows/)
 2. Open Command Prompt / Terminal / PowerShell.
 3. Type `python --version` to ensure that Python gets recognized by your system. If it returns the python version properly, proceed to step 4.
