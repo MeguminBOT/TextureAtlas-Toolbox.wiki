@@ -16,6 +16,13 @@ Download the .exe file from your preferred link.
 You should now be able to run the "TextureAtlas to GIF and Frames.py" file by double clicking it. If not, then open a Command Prompt / Terminal / PowerShell window in the same folder as the script and type `python TextureAtlas to GIF and Frames.py`.
 
 # Mac OSX
+### Half automatic install (Untested, I dont own a MAC):
+
+1. Open a terminal window and navigate to wherever you downloaded the scripts.
+2. Type `chmod +x setup_pythonOSX.sh` this makes the python install script executable.
+3. Type `./setup_pythonOSX.sh` and press the enter, python and the required packages should now install
+
+### Manual install:
 1. Download and Install Python 3.10+. You can download Python here: [https://www.python.org/downloads/](https://www.python.org/downloads/macos/)
 2. Go to Applications > Utilities and open Terminal.
 3. Type `python --version` to ensure that Python gets recognized by your system. If it returns the python version properly, proceed to step 4.
